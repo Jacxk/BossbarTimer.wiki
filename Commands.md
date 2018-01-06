@@ -1,0 +1,8 @@
+# Commands:
+There are some commands that can help you in the process of viewing/testing a bar. Those commands are the following:
+- **/bbt help** - Displays all the available commands.
+- **/bbt reload** - This command is used to reload the config.
+- **/bbt start <BarKeyName>** - With this command you can start a new bar and see how it looks like and leave it active.
+- **/bbt stop <BarKeyName>** - With this command you can stop a current bar active in case you started the wrong one.
+
+Tip: You can use the **tab** key in you keyboard to see the current available bars when there is <BarKeyName> as an argument.
