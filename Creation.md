@@ -19,3 +19,5 @@ After you completed the second step you'll notice that a new menu has been opene
 ![First Step](http://yfermin.bplaced.net/images/WIKI/create-bar-2.jpg)
 
 Note: Don't be afraid to accidentally close the menu, because if you do you can reopen it with **/bbt**, this could be useful if you want to see better in how the bar is looking.
+
+[<img align="right" width="50" height="50" src="http://www.emoji.co.uk/files/apple-emojis/symbols-ios/904-black-right-pointing-double-triangle.png">](https://github.com/Jacxk/BossbarTimer/wiki/Colors-and-Styles)
