@@ -8,5 +8,6 @@ There are some commands that can help you in the process of viewing/testing a ba
 Tip: You can use the **tab** key in you keyboard to see the current available bars when there is <BarKeyName> as an argument.
 
 ##
+[<img align="left" width="50" height="50" src="https://www.emojibase.com/resources/img/emojis/apple/x23ea.png.pagespeed.ic.zPKQJP4dEu.png">](https://github.com/Jacxk/BossbarTimer/wiki/Getting-Started)
 
 [<img align="right" width="50" height="50" src="http://www.emoji.co.uk/files/apple-emojis/symbols-ios/904-black-right-pointing-double-triangle.png">](https://github.com/Jacxk/BossbarTimer/wiki/Creation)
