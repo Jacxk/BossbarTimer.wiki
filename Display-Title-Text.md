@@ -14,3 +14,7 @@ When we hover over the item we can see that there are a lot *option*, also it sh
 
 ### Now you can play around adding and removing frames. This is how my bar will look like for this tutorial. *See image below.*
 ![](http://yfermin.bplaced.net/images/WIKI/awesome-tutorial.gif)
+
+##
+
+[<img align="left" width="50" height="50" src="https://www.emojibase.com/resources/img/emojis/apple/x23ea.png.pagespeed.ic.zPKQJP4dEu.png">](https://github.com/Jacxk/BossbarTimer/wiki/Colors-and-Styles)
