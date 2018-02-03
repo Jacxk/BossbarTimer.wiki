@@ -22,5 +22,6 @@ Now you while you are in the menu you can choose any style you want I'll choose 
 ### Remember that you can go back to the menu interface using the main command **/bbt**
 
 ##
+[<img align="left" width="50" height="50" src="https://www.emojibase.com/resources/img/emojis/apple/x23ea.png.pagespeed.ic.zPKQJP4dEu.png">](https://github.com/Jacxk/BossbarTimer/wiki/Creation)
 
 [<img align="right" width="50" height="50" src="http://www.emoji.co.uk/files/apple-emojis/symbols-ios/904-black-right-pointing-double-triangle.png">](https://github.com/Jacxk/BossbarTimer/wiki/Display-Title-Text)
