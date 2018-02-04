@@ -10,3 +10,7 @@ When you click either of those it will popup another menu called **Confirm...**.
 ***
 
 **That was all for this tutorial. Hope you create beautiful bars and thanks for the support buying the plugin, if you bought it, if you didn't... well... I guess you don't have money yet and I hope that you buy when you have.**
+
+##
+
+[<img align="left" width="50" height="50" src="https://www.emojibase.com/resources/img/emojis/apple/x23ea.png.pagespeed.ic.zPKQJP4dEu.png">](https://github.com/Jacxk/BossbarTimer/wiki/Advanced-Settings)
