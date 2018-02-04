@@ -4,7 +4,7 @@ In the Advanced Settings you can find a variety of options to chose from so the 
 
 ***
 
-## Timer Time
+## Countdown Timer
 
 If you didn't noticed the purpose of this plugin is to display a bar with that acts as a countdown. So now we are are in the interesting part. Here we can change the countdown time of the bar to one day, one month, etc. If you click the *name tag* you'll enter in the "Editing Time Mode" where you can enter the time you want the bar to be on. ***See image below***. In the chat you can enter the time in seconds but there is a really easier way to enter long periods of time you can type **1h 30m 25s** so you don't have to enter all that in seconds, and do not put the numbers all together.
 
