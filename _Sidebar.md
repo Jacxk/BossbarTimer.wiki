@@ -4,6 +4,9 @@
 
 **Creating new Bars**
 - [Creation](https://github.com/Jacxk/BossbarTimer/wiki/Creation)
+  - [Step #1](https://github.com/Jacxk/BossbarTimer/wiki/Creation#step-1)
+  - [Step #2](https://github.com/Jacxk/BossbarTimer/wiki/Creation#step-2)
+  - [Step #3](https://github.com/Jacxk/BossbarTimer/wiki/Creation#step-3)
 - [Colors and Styles](https://github.com/Jacxk/BossbarTimer/wiki/Colors-and-Styles)
   - [Colors](https://github.com/Jacxk/BossbarTimer/wiki/Colors-and-Styles#colors)
   - [Styles](https://github.com/Jacxk/BossbarTimer/wiki/Colors-and-Styles#styles)
