@@ -3,6 +3,7 @@
 - [Commands](https://github.com/Jacxk/BossbarTimer/wiki/Commands)
 
 **Creating new Bars**
+- [Edit Current Bar](https://github.com/Jacxk/BossbarTimer/wiki/Creation)
 - [Creation](https://github.com/Jacxk/BossbarTimer/wiki/Creation)
   - [Step #1](https://github.com/Jacxk/BossbarTimer/wiki/Creation#step-1)
   - [Step #2](https://github.com/Jacxk/BossbarTimer/wiki/Creation#step-2)
@@ -15,3 +16,4 @@
   - [Edit Countdown](https://github.com/Jacxk/BossbarTimer/wiki/Advanced-Settings#timer-time)
   - [Ending Commands](https://github.com/Jacxk/BossbarTimer/wiki/Advanced-Settings#ending-commands)
   - [Announcer Mode](https://github.com/Jacxk/BossbarTimer/wiki/Advanced-Settings#announcer-mode)
+- [Saving](https://github.com/Jacxk/BossbarTimer/wiki/Saving)
