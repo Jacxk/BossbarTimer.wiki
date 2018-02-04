@@ -11,7 +11,3 @@ If you hover over one of the books (that represent a bar) you'll get some info a
 ***
 
 **Note: You can edit and create bar within the config...**
-
-##
-
-[<img align="right" width="50" height="50" src="http://www.emoji.co.uk/files/apple-emojis/symbols-ios/904-black-right-pointing-double-triangle.png">](https://github.com/Jacxk/BossbarTimer/wiki/Creation)
