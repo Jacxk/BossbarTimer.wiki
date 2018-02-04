@@ -8,6 +8,10 @@ When you are inside the menu will see a big inventory with you bars in it. You h
 
 If you hover over one of the books (that represent a bar) you'll get some info about it like time, color and style. The name of the item would be the key name of your bar.
 
-##
+***
 
 **Note: You can edit and create bar within the config...**
+
+##
+
+[<img align="right" width="50" height="50" src="http://www.emoji.co.uk/files/apple-emojis/symbols-ios/904-black-right-pointing-double-triangle.png">](https://github.com/Jacxk/BossbarTimer/wiki/Creation)
