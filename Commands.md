@@ -7,6 +7,15 @@ There are some commands that can help you in the process of viewing/testing a ba
 
 Tip: You can use the **tab** key in you keyboard to see the current available bars when there is <BarKeyName> as an argument.
 
+# Permissions:
+- **bossbartimer.***: get access to everything in the plugin.
+- **bossbartimer.help**: Get access to the help message.
+- **bossbartimer.start**: Get access to use the start command.
+- **bossbartimer.stop**: Get access to use the stop command.
+- **bossbartimer.open**: Get access to open the main menu.
+- **bossbartimer.create**: Get access to click the create new bar option.
+- **bossbartimer.edit**: Get access to click the edit current bar option.
+
 ##
 [<img align="left" width="50" height="50" src="https://www.emojibase.com/resources/img/emojis/apple/x23ea.png.pagespeed.ic.zPKQJP4dEu.png">](https://github.com/Jacxk/BossbarTimer/wiki/Getting-Started)
 
