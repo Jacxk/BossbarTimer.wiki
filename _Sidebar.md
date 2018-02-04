@@ -1,6 +1,6 @@
 **Getting Started**
 - [Installation](https://github.com/Jacxk/BossbarTimer/wiki/Getting-Started)
-- [Commands](https://github.com/Jacxk/BossbarTimer/wiki/Commands)
+- [Commands and Permissions](https://github.com/Jacxk/BossbarTimer/wiki/Commands)
 
 **Creating new Bars**
 - [Edit Current Bar](https://github.com/Jacxk/BossbarTimer/wiki/Creation)
