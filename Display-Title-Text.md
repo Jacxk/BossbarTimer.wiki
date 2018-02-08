@@ -18,3 +18,5 @@ When we hover over the item we can see that there are a lot *option*, also it sh
 ##
 
 [<img align="left" width="50" height="50" src="https://www.emojibase.com/resources/img/emojis/apple/x23ea.png.pagespeed.ic.zPKQJP4dEu.png">](https://github.com/Jacxk/BossbarTimer/wiki/Colors-and-Styles)
+
+[<img align="right" width="50" height="50" src="http://www.emoji.co.uk/files/apple-emojis/symbols-ios/904-black-right-pointing-double-triangle.png">](https://github.com/Jacxk/BossbarTimer/wiki/Advanced-Settings)
